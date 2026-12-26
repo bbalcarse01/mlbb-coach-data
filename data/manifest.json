@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T22:29:48Z",
+ "generated_at": "2026-12-26T21:24:08Z",
  "source": "mobilelegends.com",
  "files": {
   "heroes.json": {
-   "sha256": "ae78248e5940c6aa2af4e7a51e212732178bb7749864709a5eec3cc080f8656c",
+   "sha256": "9585d4613001ce91f984b31e943d33992aa2611c47a7b7fd08f1d2110db845db",
    "bytes": 51095
   },
   "stats_glory.json": {
-   "sha256": "c0a15c13626d69e45c8f0f2350e9625adad52ddc87ea7478e44935d9a3514ed3",
+   "sha256": "7e0953efe3ce28b09ed63797719ab1f2688d02c0fcd75b93fdefef55822c7fe2",
    "bytes": 17092
   },
   "matchups.json": {
-   "sha256": "868ab3854862c0a025f74c9e092aa92aa7765aa1077a3ac176607d72726f825a",
+   "sha256": "cdaac775c30ce1c99dec6401b0d9f2ae669e934cf4c88c889dd51c090be9f6e5",
    "bytes": 154636
   },
   "builds.json": {
@@ -20,20 +20,20 @@
    "bytes": 548260
   },
   "role_pools.json": {
-   "sha256": "f11c83ef4a5ef11248d8a0bc29e83e186789392c17a1a6332530b4b8a159eb54",
+   "sha256": "0aa0bb6e9dd87d84f848b8cffb0b210c4229619540daf79b591efbab8fc4b329",
    "bytes": 2972
   },
   "synergy.json": {
-   "sha256": "05fc0857f25ff40dcafb5c557da59381692c4ee5e73a44e3ace4df76692e5c5c",
+   "sha256": "6b82d734269f22741922fef95bd48c4e3089c6d4701d1e6b433f675306af8c37",
    "bytes": 63517
   },
   "ranks.json": {
-   "sha256": "4a889f7d5f614b3e30ce2758f50983394140e24aa0160abfc1fdde10e2fde38c",
+   "sha256": "6f7155a22bd30cfe19ab991eb2cd26fdc2327d03945a3bf503215d10d3ad19b7",
    "bytes": 630591
   },
   "trends.json": {
-   "sha256": "7d16596ede5a14ab12dfc4b92460217d706cf702ddf8c082707b6ab6222aef7c",
-   "bytes": 160499
+   "sha256": "769000b8c78574987068753000d51123a9bd6eb641ff4ffb227cc0895f2accb4",
+   "bytes": 160529
   }
  },
  "warnings": []
