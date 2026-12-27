@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T21:34:33Z",
+ "generated_at": "2026-12-27T21:53:20Z",
  "source": "mlbbhub.com",
  "current_patch": "2.2.38",
  "heroes": [
@@ -133,7 +133,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 2,
@@ -284,7 +284,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 3,
@@ -420,7 +420,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 4,
@@ -586,7 +586,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 5,
@@ -732,7 +732,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 6,
@@ -873,7 +873,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 7,
@@ -1019,7 +1019,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 8,
@@ -1170,7 +1170,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 9,
@@ -1311,7 +1311,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 10,
@@ -1457,7 +1457,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 11,
@@ -1608,7 +1608,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 12,
@@ -1739,7 +1739,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 13,
@@ -1870,7 +1870,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 14,
@@ -2021,7 +2021,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 15,
@@ -2157,7 +2157,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 16,
@@ -2293,7 +2293,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 17,
@@ -2439,7 +2439,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 18,
@@ -2575,7 +2575,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 19,
@@ -2716,7 +2716,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 20,
@@ -2852,7 +2852,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 21,
@@ -2988,7 +2988,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 22,
@@ -3114,7 +3114,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 23,
@@ -3250,7 +3250,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 24,
@@ -3386,7 +3386,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 25,
@@ -3522,7 +3522,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 26,
@@ -3673,7 +3673,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 27,
@@ -3814,7 +3814,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 28,
@@ -3965,7 +3965,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 29,
@@ -4116,7 +4116,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 30,
@@ -4277,7 +4277,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 31,
@@ -4423,7 +4423,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 32,
@@ -4574,7 +4574,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 33,
@@ -4755,7 +4755,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 34,
@@ -4906,7 +4906,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 35,
@@ -5057,7 +5057,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 36,
@@ -5193,7 +5193,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 37,
@@ -5364,7 +5364,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 38,
@@ -5525,7 +5525,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 39,
@@ -5676,7 +5676,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 40,
@@ -5827,7 +5827,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 41,
@@ -5978,7 +5978,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 42,
@@ -6129,7 +6129,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 43,
@@ -6275,7 +6275,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 44,
@@ -6421,7 +6421,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 45,
@@ -6572,7 +6572,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 46,
@@ -6698,7 +6698,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 47,
@@ -6839,7 +6839,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 48,
@@ -6995,7 +6995,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 49,
@@ -7151,7 +7151,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 50,
@@ -7302,7 +7302,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 51,
@@ -7443,7 +7443,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 52,
@@ -7579,7 +7579,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 53,
@@ -7720,7 +7720,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 54,
@@ -7866,7 +7866,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 55,
@@ -8007,7 +8007,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 56,
@@ -8148,7 +8148,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 57,
@@ -8284,7 +8284,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 58,
@@ -8435,7 +8435,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 59,
@@ -8571,7 +8571,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 60,
@@ -8717,7 +8717,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 61,
@@ -8868,7 +8868,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 62,
@@ -9004,7 +9004,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 63,
@@ -9150,7 +9150,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 64,
@@ -9291,7 +9291,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 65,
@@ -9427,7 +9427,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 66,
@@ -9563,7 +9563,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 67,
@@ -9719,7 +9719,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 68,
@@ -9855,7 +9855,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 69,
@@ -9991,7 +9991,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 70,
@@ -10112,7 +10112,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 71,
@@ -10248,7 +10248,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 72,
@@ -10414,7 +10414,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 73,
@@ -10570,7 +10570,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 74,
@@ -10721,7 +10721,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 75,
@@ -10862,7 +10862,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 76,
@@ -11003,7 +11003,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 77,
@@ -11139,7 +11139,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 78,
@@ -11285,7 +11285,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 79,
@@ -11426,7 +11426,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 80,
@@ -11562,7 +11562,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 81,
@@ -11733,7 +11733,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 82,
@@ -11894,7 +11894,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 83,
@@ -12050,7 +12050,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 84,
@@ -12191,7 +12191,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 85,
@@ -12347,7 +12347,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 86,
@@ -12483,7 +12483,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 87,
@@ -12629,7 +12629,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 88,
@@ -12760,7 +12760,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 89,
@@ -12886,7 +12886,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 90,
@@ -13042,7 +13042,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 91,
@@ -13178,7 +13178,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 92,
@@ -13324,7 +13324,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 93,
@@ -13460,7 +13460,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 94,
@@ -13596,7 +13596,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 95,
@@ -13747,7 +13747,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 96,
@@ -13888,7 +13888,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 97,
@@ -14024,7 +14024,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 98,
@@ -14170,7 +14170,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 99,
@@ -14321,7 +14321,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 100,
@@ -14457,7 +14457,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 101,
@@ -14593,7 +14593,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 102,
@@ -14744,7 +14744,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 103,
@@ -14895,7 +14895,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 104,
@@ -15066,7 +15066,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 105,
@@ -15202,7 +15202,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 106,
@@ -15338,7 +15338,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 107,
@@ -15489,7 +15489,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 108,
@@ -15625,7 +15625,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 109,
@@ -15766,7 +15766,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 110,
@@ -15902,7 +15902,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 111,
@@ -16038,7 +16038,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 112,
@@ -16189,7 +16189,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 113,
@@ -16340,7 +16340,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 114,
@@ -16481,7 +16481,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 115,
@@ -16617,7 +16617,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 116,
@@ -16768,7 +16768,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 117,
@@ -16919,7 +16919,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 118,
@@ -17085,7 +17085,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 119,
@@ -17221,7 +17221,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 120,
@@ -17357,7 +17357,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 121,
@@ -17493,7 +17493,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 122,
@@ -17634,7 +17634,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 123,
@@ -17775,7 +17775,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 124,
@@ -17911,7 +17911,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 125,
@@ -18067,7 +18067,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 126,
@@ -18228,7 +18228,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 127,
@@ -18364,7 +18364,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 128,
@@ -18520,7 +18520,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 129,
@@ -18663,7 +18663,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 130,
@@ -18794,7 +18794,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 131,
@@ -18950,7 +18950,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 132,
@@ -19106,7 +19106,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 133,
@@ -19257,7 +19257,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   },
   {
    "hero_id": 134,
@@ -19383,7 +19383,7 @@
     }
    ],
    "build_patch": "2.2.38",
-   "stale": false
+   "stale": true
   }
  ]
 }

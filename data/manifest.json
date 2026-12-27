@@ -1,40 +1,42 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T21:24:08Z",
- "source": "mobilelegends.com",
+ "generated_at": "2026-12-27T21:53:20Z",
+ "source": "mlbbhub.com, mobilelegends.com",
  "files": {
   "heroes.json": {
-   "sha256": "9585d4613001ce91f984b31e943d33992aa2611c47a7b7fd08f1d2110db845db",
+   "sha256": "f90be0024a76b3f238edd784ba35ba46de035dce2718224741cb4affcf1de3bf",
    "bytes": 51095
   },
   "stats_glory.json": {
-   "sha256": "7e0953efe3ce28b09ed63797719ab1f2688d02c0fcd75b93fdefef55822c7fe2",
-   "bytes": 17092
+   "sha256": "40598dbb8002351fabddacded085ba36bce8a0c3c3ac533eb2001a7a2c698e24",
+   "bytes": 17087
   },
   "matchups.json": {
-   "sha256": "cdaac775c30ce1c99dec6401b0d9f2ae669e934cf4c88c889dd51c090be9f6e5",
-   "bytes": 154636
+   "sha256": "3ad33f82cc7d912ef523284e22fa7710f47d97cc54918e7cccf011292fdfcb24",
+   "bytes": 150375
   },
   "builds.json": {
-   "sha256": "51af7b0538436b99ba597f244dd7f164c616135cc2802ed74e5e2d900d8c1485",
-   "bytes": 548260
+   "sha256": "13eee1f6d75984bdfd30c3576d112faa9e4ee1093e90d716364f32d1f60e345a",
+   "bytes": 548126
   },
   "role_pools.json": {
-   "sha256": "0aa0bb6e9dd87d84f848b8cffb0b210c4229619540daf79b591efbab8fc4b329",
+   "sha256": "712c977820108a010958fddd6175dd42fd9f6ecc4526a52cca873e34c00a4d6d",
    "bytes": 2972
   },
   "synergy.json": {
-   "sha256": "6b82d734269f22741922fef95bd48c4e3089c6d4701d1e6b433f675306af8c37",
-   "bytes": 63517
+   "sha256": "5afb3b374d34a89ff8ce336fee2aab60f2802f52892658509f7d0b8bc0265636",
+   "bytes": 64301
   },
   "ranks.json": {
-   "sha256": "6f7155a22bd30cfe19ab991eb2cd26fdc2327d03945a3bf503215d10d3ad19b7",
-   "bytes": 630591
+   "sha256": "bd174b2cc7b5b94399bd0c80e8936a79e4ac215373cb0a34719c6c38dedec7a9",
+   "bytes": 627183
   },
   "trends.json": {
-   "sha256": "769000b8c78574987068753000d51123a9bd6eb641ff4ffb227cc0895f2accb4",
-   "bytes": 160529
+   "sha256": "61213d630372f0ffd922d2bd9426f07b0caeddb839f676964bd33b10abc0efc7",
+   "bytes": 160527
   }
  },
- "warnings": []
+ "warnings": [
+  "134 hero builds are flagged stale by the source (older than current patch)"
+ ]
 }
